@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "BricolageGrotesque";
+  src: url("/assets/fonts/BricolageGrotesque.woff2") format("woff2");
+  font-weight: 200 800;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "GeneralSans";
+  src: url("/assets/fonts/GeneralSans.woff2") format("woff2");
+  font-weight: 200 700;
+  font-display: swap;
+}
+
+@layer base {
+  :root {
+    --radius: 0.5rem;
+    --background: 0.085 0 0;
+    --foreground: 0.98 0 0;
+    --card: 0.115 0 0;
+    --card-foreground: 0.98 0 0;
+    --popover: 0.13 0 0;
+    --popover-foreground: 0.98 0 0;
+    --primary: 0.53 0.23 27;
+    --primary-foreground: 0.98 0 0;
+    --secondary: 0.16 0 0;
+    --secondary-foreground: 0.98 0 0;
+    --muted: 0.18 0 0;
+    --muted-foreground: 0.6 0 0;
+    --accent: 0.53 0.23 27;
+    --accent-foreground: 0.98 0 0;
+    --destructive: 0.53 0.23 27;
+    --destructive-foreground: 0.98 0 0;
+    --border: 0.22 0 0;
+    --input: 0.2 0 0;
+    --ring: 0.53 0.23 27;
+    --chart-1: 0.53 0.23 27;
+    --chart-2: 0.7 0.15 180;
+    --chart-3: 0.75 0.12 120;
+    --chart-4: 0.8 0.18 60;
+    --chart-5: 0.6 0.2 300;
+    --sidebar: 0.115 0 0;
+    --sidebar-foreground: 0.98 0 0;
+    --sidebar-primary: 0.53 0.23 27;
+    --sidebar-primary-foreground: 0.98 0 0;
+    --sidebar-accent: 0.18 0 0;
+    --sidebar-accent-foreground: 0.98 0 0;
+    --sidebar-border: 0.22 0 0;
+    --sidebar-ring: 0.53 0.23 27;
+  }
+
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: "GeneralSans", sans-serif;
+  }
+}
+
+.font-display {
+  font-family: "BricolageGrotesque", sans-serif;
+}
+
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
